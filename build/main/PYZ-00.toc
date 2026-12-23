@@ -1,6 +1,6 @@
-('C:\\Users\\mbfog\\Desktop\\Python\\Snake\\build\\main\\PYZ-00.pyz',
+('C:\\Users\\mbfog\\Desktop\\Magna Opera\\Snake\\build\\main\\PYZ-00.pyz',
  [('SnakeSection',
-   'C:\\Users\\mbfog\\Desktop\\Python\\Snake\\SnakeSection.py',
+   'C:\\Users\\mbfog\\Desktop\\Magna Opera\\Snake\\SnakeSection.py',
    'PYMODULE'),
   ('__future__',
    'C:\\Users\\mbfog\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\__future__.py',
